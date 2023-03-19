@@ -5,7 +5,7 @@
 separate from the Combat Playlist.
 
 * The following initaitive setting has been removed and no longer available:
-  * **Only Roll Initiative for NPCs?** - When adding combatants to the combat tracker, only roll for NPCs and not PCs. If your players like to roll their own initiatives. Doesn't do anything for the OSE system.
+  * ~~**Only Roll Initiative for NPCs?**~~ - When adding combatants to the combat tracker, only roll for NPCs and not PCs. If your players like to roll their own initiatives. Doesn't do anything for the OSE system.
 
 * **Setup Combat playlists** - A new window will open where you can create your Combat Playlist settings. You can have any number of playlists defined for any number of scenes or no scenes. If you have multiple playlists defined, it is recommended to enable the `Choose Playlist` option, otherwise a **Random** playlist will be chosen to start. (see below for more info)
   * **Playlist** - select from a list of playlists to play when starting combat
