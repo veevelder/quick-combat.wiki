@@ -20,3 +20,7 @@ separate from the Combat Playlist.
 * **PF2E Auto Initiative** (PF2e Only!) Change what method to roll initiatives, Default = System Default, Fast = Roll Perception for every NPC and PC no dialogs, Prompt = Present Dialogs to Players and GM to choose Initiative type, Fast/Prompt = Roll Perception for NPCs and Prompt Players.
 * **Remove Defeated NPCs?** - Will delete any of the defeated NPC tokens from the scene.
 * **Enable Combat Markers?** - (Only Available with Jules&Ben's Animated Assets and Sequencer Modules) Adds combat markers to current token and on deck token.
+* **On Deck Animation** - Set the On Deck Animation File. Either a file path or the name from Sequencer Database
+* **Active Turn Animation** - Set the Active Turn Animation File. Either a file path or the name from Sequencer Database
+
+![settings](https://user-images.githubusercontent.com/5912400/226204741-9aff8d92-7352-4768-af9f-13ba34d09487.png)
