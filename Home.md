@@ -3,10 +3,14 @@
 * Start/Stop a Combat Playlist
 * Start a Fanfare Track to Play After Combat Ends
 * Select Tokens to automatically add them to the Combat Tracker
+  * (DND5e Only) Has a compendium that includes class features to ignore when adding tokens to the combat tracker.
 * Auto roll for Initiative
 * Add Experience to PCs after combat
 * Remove Defeated NPCs from the map
 * Display Turn Order Markers
+  * This Feature Requires the following Modules to be enabled:
+    * [Sequencer](https://github.com/fantasycalendar/FoundryVTT-Sequencer)
+    * [Jules&Ben's Animated Assets](https://github.com/Jules-Bens-Aa/JB2A_DnD5e)
 
 # Current Game System Support
 The Following Game Systems have been tested with this module and make full use of the above features.
