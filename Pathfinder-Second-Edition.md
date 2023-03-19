@@ -12,7 +12,6 @@ This setting will enable how initiatives will be automated
 With the Default Auto initiative setting, the GM will see the default prompts
 ![pf2e_default](https://user-images.githubusercontent.com/5912400/226203509-e1a307ef-3401-46b6-8319-a598a3f0e732.png)
 
-
 ## Fast
 With the Fast Auto initiative setting, the GM and Players will see no prompt and every NPC and PC will roll Perception.
 
@@ -34,6 +33,5 @@ The GM has options to roll all of the NPCs as the same initiative type by select
 
 ![initiative_options_dialog](https://user-images.githubusercontent.com/5912400/226203620-f9b6c5e9-74c8-4c46-95e0-27c797e13384.png)
 
-
-#### Fast/Prompt
+## Fast/Prompt
 With Fast/Prompt Auto initiative setting, it will roll all NPCs with the Perception initiative, and every Player will see a prompt asking for the initiative type to roll. If any player is not connected at the time, the roll prompt will go to the GM.
