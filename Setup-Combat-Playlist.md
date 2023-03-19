@@ -5,9 +5,9 @@ Open the Quick Combat Playlist window to configure any number of playlists.
 
 ![playlist](https://user-images.githubusercontent.com/5912400/226201954-b04b38fd-aa22-4b63-8eaa-4cfb176230ab.png)
 
-Start Combat.
+[[Start Combat|Start-Combat]]
 
 ![playlist-start](https://user-images.githubusercontent.com/5912400/226202094-9c2aff98-7628-42fc-be23-dbb47a69e9a5.png)
 
 
-Stop Combat and will start the "Background" playlist again.
+[[End Combat|End-Combat]] and will start the "Background" playlist again.
