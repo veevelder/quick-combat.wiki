@@ -1,4 +1,4 @@
-#Features
+# Features
 
 * Start/Stop a Combat Playlist
 * Start a Fanfare Track to Play After Combat Ends
