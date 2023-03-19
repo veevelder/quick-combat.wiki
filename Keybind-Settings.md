@@ -1,4 +1,4 @@
-![Quick Combat Settings](images/settings-keybind.png)
+![Quick Combat Settings](https://raw.githubusercontent.com/veevelder/quick-combat/main/images/settings-keybind.png)
 
 Under the Configure Control Settings Menu is located a **Quick Combat** Action Category. Where the Combat Toggle Keybind setting is now located. This can be changed as before.
 
