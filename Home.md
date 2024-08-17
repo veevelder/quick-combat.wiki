@@ -3,7 +3,7 @@
 * Start/Stop a Combat Playlist
 * Start a Fanfare Track to Play After Combat Ends
 * Select Tokens to automatically add them to the Combat Tracker
-  * (DND5e Only) Has a compendium that includes class features to ignore when adding tokens to the combat tracker.
+  * Exclude Tokens from combat with the [Tagger](https://github.com/veevelder/quick-combat/wiki/Pets-and-Summons) Module
 * Auto roll for Initiative
 * Add Experience to PCs after combat
 * Remove Defeated NPCs from the map
